@@ -138,14 +138,6 @@ sites:
     maxResponseTime: 5000
     __dangerous__body_down_if_text_missing: '<base href="https://auth.zebbox.net/"'
 
-  - name: grafana (ingress + SSO)
-    slug: grafana
-    url: https://grafana.zebbox.net/
-    expectedStatusCodes:
-      - 200
-    maxResponseTime: 5000
-    __dangerous__body_down_if_text_missing: '<base href="https://auth.zebbox.net/"'
-
   - name: n8n (ingress + SSO)
     slug: n8n
     url: https://n8n.zebbox.net/
