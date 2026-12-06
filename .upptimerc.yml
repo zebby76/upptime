@@ -145,11 +145,3 @@ sites:
       - 200
     maxResponseTime: 5000
     __dangerous__body_down_if_text_missing: '<base href="https://auth.zebbox.net/"'
-
-  - name: whoami (ingress + SSO)
-    slug: whoami
-    url: https://whoami.zebbox.net/
-    expectedStatusCodes:
-      - 200
-    maxResponseTime: 5000
-    __dangerous__body_down_if_text_missing: '<base href="https://auth.zebbox.net/"'
