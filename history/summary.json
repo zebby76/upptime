@@ -166,19 +166,19 @@
     "url": "https://vault.zebbox.net/",
     "icon": "https://icons.duckduckgo.com/ip3/vault.zebbox.net.ico",
     "slug": "vault",
-    "status": "down",
-    "uptime": "100.00%",
-    "uptimeDay": "99.98%",
-    "uptimeWeek": "100.00%",
-    "uptimeMonth": "100.00%",
-    "uptimeYear": "100.00%",
-    "time": 504,
-    "timeDay": 437,
-    "timeWeek": 436,
-    "timeMonth": 499,
-    "timeYear": 504,
+    "status": "up",
+    "uptime": "99.99%",
+    "uptimeDay": "99.66%",
+    "uptimeWeek": "99.95%",
+    "uptimeMonth": "99.99%",
+    "uptimeYear": "99.99%",
+    "time": 512,
+    "timeDay": 575,
+    "timeWeek": 477,
+    "timeMonth": 509,
+    "timeYear": 512,
     "dailyMinutesDown": {
-      "2026-12-13": 0
+      "2026-12-13": 5
     }
   },
   {
