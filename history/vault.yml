@@ -1,7 +1,7 @@
 url: https://vault.zebbox.net/
-status: up
-code: 200
-responseTime: 407
-lastUpdated: 2026-12-13T09:57:45.738Z
+status: down
+code: 502
+responseTime: 467
+lastUpdated: 2026-12-13T18:46:35.517Z
 startTime: 2026-11-08T20:46:12.553Z
 generator: Upptime <https://github.com/upptime/upptime>
