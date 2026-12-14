@@ -5,18 +5,19 @@
     "icon": "https://icons.duckduckgo.com/ip3/www.zebbox.net.ico",
     "slug": "www",
     "status": "down",
-    "uptime": "99.99%",
-    "uptimeDay": "99.78%",
-    "uptimeWeek": "99.97%",
-    "uptimeMonth": "99.99%",
-    "uptimeYear": "99.99%",
+    "uptime": "99.98%",
+    "uptimeDay": "99.17%",
+    "uptimeWeek": "99.88%",
+    "uptimeMonth": "99.97%",
+    "uptimeYear": "99.98%",
     "time": 614,
     "timeDay": 511,
     "timeWeek": 454,
     "timeMonth": 624,
     "timeYear": 614,
     "dailyMinutesDown": {
-      "2026-12-13": 3
+      "2026-12-14": 3,
+      "2026-12-13": 9
     }
   },
   {
@@ -25,11 +26,11 @@
     "icon": "https://icons.duckduckgo.com/ip3/oria.zebbox.net.ico",
     "slug": "oria-portail",
     "status": "down",
-    "uptime": "97.34%",
-    "uptimeDay": "99.80%",
-    "uptimeWeek": "99.97%",
-    "uptimeMonth": "97.41%",
-    "uptimeYear": "97.34%",
+    "uptime": "97.32%",
+    "uptimeDay": "99.19%",
+    "uptimeWeek": "99.88%",
+    "uptimeMonth": "97.39%",
+    "uptimeYear": "97.32%",
     "time": 664,
     "timeDay": 453,
     "timeWeek": 448,
@@ -39,7 +40,8 @@
       "2026-11-09": 212,
       "2026-11-23": 599,
       "2026-11-30": 531,
-      "2026-12-13": 3
+      "2026-12-14": 3,
+      "2026-12-13": 8
     }
   },
   {
@@ -48,11 +50,11 @@
     "icon": "https://icons.duckduckgo.com/ip3/oria-w1.zebbox.net.ico",
     "slug": "oria-monde-1",
     "status": "down",
-    "uptime": "97.34%",
-    "uptimeDay": "99.82%",
-    "uptimeWeek": "99.97%",
-    "uptimeMonth": "97.42%",
-    "uptimeYear": "97.34%",
+    "uptime": "97.33%",
+    "uptimeDay": "99.21%",
+    "uptimeWeek": "99.89%",
+    "uptimeMonth": "97.40%",
+    "uptimeYear": "97.33%",
     "time": 518,
     "timeDay": 448,
     "timeWeek": 425,
@@ -62,7 +64,8 @@
       "2026-11-09": 212,
       "2026-11-23": 599,
       "2026-11-30": 531,
-      "2026-12-13": 3
+      "2026-12-14": 3,
+      "2026-12-13": 8
     }
   },
   {
@@ -71,11 +74,11 @@
     "icon": "https://icons.duckduckgo.com/ip3/oria-w2.zebbox.net.ico",
     "slug": "oria-monde-2",
     "status": "down",
-    "uptime": "97.35%",
-    "uptimeDay": "99.83%",
-    "uptimeWeek": "99.98%",
-    "uptimeMonth": "97.42%",
-    "uptimeYear": "97.35%",
+    "uptime": "97.33%",
+    "uptimeDay": "99.23%",
+    "uptimeWeek": "99.89%",
+    "uptimeMonth": "97.40%",
+    "uptimeYear": "97.33%",
     "time": 495,
     "timeDay": 225,
     "timeWeek": 371,
@@ -85,7 +88,8 @@
       "2026-11-09": 212,
       "2026-11-23": 598,
       "2026-11-30": 531,
-      "2026-12-13": 2
+      "2026-12-14": 3,
+      "2026-12-13": 8
     }
   },
   {
@@ -94,11 +98,11 @@
     "icon": "https://icons.duckduckgo.com/ip3/oria-w3.zebbox.net.ico",
     "slug": "oria-monde-3",
     "status": "down",
-    "uptime": "97.35%",
-    "uptimeDay": "99.85%",
-    "uptimeWeek": "99.98%",
-    "uptimeMonth": "97.42%",
-    "uptimeYear": "97.35%",
+    "uptime": "97.33%",
+    "uptimeDay": "99.25%",
+    "uptimeWeek": "99.89%",
+    "uptimeMonth": "97.40%",
+    "uptimeYear": "97.33%",
     "time": 567,
     "timeDay": 270,
     "timeWeek": 374,
@@ -108,7 +112,8 @@
       "2026-11-09": 211,
       "2026-11-23": 598,
       "2026-11-30": 530,
-      "2026-12-13": 2
+      "2026-12-14": 3,
+      "2026-12-13": 8
     }
   },
   {
@@ -116,20 +121,21 @@
     "url": "https://stickers.zebbox.net/",
     "icon": "https://icons.duckduckgo.com/ip3/stickers.zebbox.net.ico",
     "slug": "stickers",
-    "status": "down",
-    "uptime": "99.99%",
-    "uptimeDay": "99.87%",
-    "uptimeWeek": "99.98%",
-    "uptimeMonth": "99.98%",
-    "uptimeYear": "99.99%",
-    "time": 620,
-    "timeDay": 410,
-    "timeWeek": 602,
-    "timeMonth": 624,
-    "timeYear": 620,
+    "status": "up",
+    "uptime": "99.97%",
+    "uptimeDay": "99.33%",
+    "uptimeWeek": "99.90%",
+    "uptimeMonth": "99.97%",
+    "uptimeYear": "99.97%",
+    "time": 646,
+    "timeDay": 854,
+    "timeWeek": 729,
+    "timeMonth": 655,
+    "timeYear": 646,
     "dailyMinutesDown": {
       "2026-12-06": 5,
-      "2026-12-13": 2
+      "2026-12-14": 2,
+      "2026-12-13": 7
     }
   },
   {
@@ -137,19 +143,20 @@
     "url": "https://auth.zebbox.net/",
     "icon": "https://icons.duckduckgo.com/ip3/auth.zebbox.net.ico",
     "slug": "auth",
-    "status": "down",
-    "uptime": "100.00%",
-    "uptimeDay": "99.89%",
-    "uptimeWeek": "99.98%",
-    "uptimeMonth": "100.00%",
-    "uptimeYear": "100.00%",
-    "time": 479,
-    "timeDay": 245,
-    "timeWeek": 364,
-    "timeMonth": 469,
-    "timeYear": 479,
+    "status": "up",
+    "uptime": "99.98%",
+    "uptimeDay": "99.34%",
+    "uptimeWeek": "99.91%",
+    "uptimeMonth": "99.98%",
+    "uptimeYear": "99.98%",
+    "time": 484,
+    "timeDay": 384,
+    "timeWeek": 398,
+    "timeMonth": 475,
+    "timeYear": 484,
     "dailyMinutesDown": {
-      "2026-12-13": 2
+      "2026-12-14": 3,
+      "2026-12-13": 7
     }
   },
   {
@@ -157,19 +164,20 @@
     "url": "https://ntfy.zebbox.net/",
     "icon": "https://icons.duckduckgo.com/ip3/ntfy.zebbox.net.ico",
     "slug": "ntfy",
-    "status": "down",
-    "uptime": "100.00%",
-    "uptimeDay": "99.91%",
-    "uptimeWeek": "99.99%",
-    "uptimeMonth": "100.00%",
-    "uptimeYear": "100.00%",
-    "time": 467,
-    "timeDay": 208,
-    "timeWeek": 352,
-    "timeMonth": 453,
-    "timeYear": 467,
+    "status": "up",
+    "uptime": "99.98%",
+    "uptimeDay": "99.35%",
+    "uptimeWeek": "99.91%",
+    "uptimeMonth": "99.98%",
+    "uptimeYear": "99.98%",
+    "time": 470,
+    "timeDay": 336,
+    "timeWeek": 378,
+    "timeMonth": 457,
+    "timeYear": 470,
     "dailyMinutesDown": {
-      "2026-12-13": 1
+      "2026-12-14": 3,
+      "2026-12-13": 7
     }
   },
   {
@@ -178,18 +186,19 @@
     "icon": "https://icons.duckduckgo.com/ip3/vault.zebbox.net.ico",
     "slug": "vault",
     "status": "down",
-    "uptime": "99.99%",
-    "uptimeDay": "99.59%",
-    "uptimeWeek": "99.94%",
-    "uptimeMonth": "99.99%",
-    "uptimeYear": "99.99%",
+    "uptime": "99.97%",
+    "uptimeDay": "98.98%",
+    "uptimeWeek": "99.85%",
+    "uptimeMonth": "99.97%",
+    "uptimeYear": "99.97%",
     "time": 501,
     "timeDay": 446,
     "timeWeek": 429,
     "timeMonth": 496,
     "timeYear": 501,
     "dailyMinutesDown": {
-      "2026-12-13": 6
+      "2026-12-13": 11,
+      "2026-12-14": 3
     }
   },
   {
@@ -197,20 +206,21 @@
     "url": "https://gt7.zebbox.net/",
     "icon": "https://icons.duckduckgo.com/ip3/gt7.zebbox.net.ico",
     "slug": "gt7",
-    "status": "down",
-    "uptime": "99.99%",
-    "uptimeDay": "99.95%",
-    "uptimeWeek": "99.99%",
-    "uptimeMonth": "100.00%",
-    "uptimeYear": "99.99%",
-    "time": 894,
-    "timeDay": 387,
-    "timeWeek": 655,
-    "timeMonth": 856,
-    "timeYear": 894,
+    "status": "up",
+    "uptime": "99.97%",
+    "uptimeDay": "99.37%",
+    "uptimeWeek": "99.91%",
+    "uptimeMonth": "99.98%",
+    "uptimeYear": "99.97%",
+    "time": 899,
+    "timeDay": 637,
+    "timeWeek": 709,
+    "timeMonth": 864,
+    "timeYear": 899,
     "dailyMinutesDown": {
       "2026-11-08": 5,
-      "2026-12-13": 1
+      "2026-12-14": 3,
+      "2026-12-13": 6
     }
   },
   {
@@ -218,21 +228,22 @@
     "url": "https://chat.zebbox.net/",
     "icon": "https://icons.duckduckgo.com/ip3/chat.zebbox.net.ico",
     "slug": "chat",
-    "status": "down",
-    "uptime": "99.98%",
-    "uptimeDay": "99.97%",
-    "uptimeWeek": "99.95%",
-    "uptimeMonth": "99.99%",
-    "uptimeYear": "99.98%",
-    "time": 999,
-    "timeDay": 396,
-    "timeWeek": 1334,
-    "timeMonth": 1008,
-    "timeYear": 999,
+    "status": "up",
+    "uptime": "99.96%",
+    "uptimeDay": "99.38%",
+    "uptimeWeek": "99.87%",
+    "uptimeMonth": "99.97%",
+    "uptimeYear": "99.96%",
+    "time": 995,
+    "timeDay": 544,
+    "timeWeek": 1289,
+    "timeMonth": 1004,
+    "timeYear": 995,
     "dailyMinutesDown": {
       "2026-11-08": 5,
       "2026-12-10": 5,
-      "2026-12-13": 0
+      "2026-12-14": 3,
+      "2026-12-13": 6
     }
   },
   {
@@ -240,20 +251,21 @@
     "url": "https://n8n.zebbox.net/",
     "icon": "https://icons.duckduckgo.com/ip3/n8n.zebbox.net.ico",
     "slug": "n8n",
-    "status": "down",
-    "uptime": "99.99%",
-    "uptimeDay": "99.98%",
-    "uptimeWeek": "100.00%",
-    "uptimeMonth": "100.00%",
-    "uptimeYear": "99.99%",
-    "time": 838,
-    "timeDay": 392,
-    "timeWeek": 566,
-    "timeMonth": 815,
-    "timeYear": 838,
+    "status": "up",
+    "uptime": "99.97%",
+    "uptimeDay": "99.39%",
+    "uptimeWeek": "99.91%",
+    "uptimeMonth": "99.98%",
+    "uptimeYear": "99.97%",
+    "time": 848,
+    "timeDay": 679,
+    "timeWeek": 642,
+    "timeMonth": 828,
+    "timeYear": 848,
     "dailyMinutesDown": {
       "2026-11-08": 5,
-      "2026-12-13": 0
+      "2026-12-14": 3,
+      "2026-12-13": 6
     }
   }
 ]
