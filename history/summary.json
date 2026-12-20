@@ -26,17 +26,17 @@
     "url": "https://oria.zebbox.net/",
     "icon": "https://icons.duckduckgo.com/ip3/oria.zebbox.net.ico",
     "slug": "oria-portail",
-    "status": "down",
-    "uptime": "97.72%",
-    "uptimeDay": "99.61%",
-    "uptimeWeek": "99.70%",
-    "uptimeMonth": "97.35%",
-    "uptimeYear": "97.72%",
-    "time": 613,
-    "timeDay": 414,
-    "timeWeek": 440,
-    "timeMonth": 552,
-    "timeYear": 613,
+    "status": "up",
+    "uptime": "97.71%",
+    "uptimeDay": "99.34%",
+    "uptimeWeek": "99.66%",
+    "uptimeMonth": "97.34%",
+    "uptimeYear": "97.71%",
+    "time": 611,
+    "timeDay": 431,
+    "timeWeek": 444,
+    "timeMonth": 551,
+    "timeYear": 611,
     "dailyMinutesDown": {
       "2026-11-09": 212,
       "2026-11-23": 599,
@@ -44,7 +44,7 @@
       "2026-12-14": 6,
       "2026-12-13": 8,
       "2026-12-17": 10,
-      "2026-12-20": 6
+      "2026-12-20": 10
     }
   },
   {
