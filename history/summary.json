@@ -83,17 +83,17 @@
     "url": "https://oria-w2.zebbox.net/",
     "icon": "https://icons.duckduckgo.com/ip3/oria-w2.zebbox.net.ico",
     "slug": "oria-monde-2",
-    "status": "degraded",
-    "uptime": "98.21%",
-    "uptimeDay": "99.28%",
-    "uptimeWeek": "99.90%",
-    "uptimeMonth": "99.89%",
-    "uptimeYear": "98.21%",
-    "time": 578,
-    "timeDay": 2306,
-    "timeWeek": 1210,
-    "timeMonth": 625,
-    "timeYear": 578,
+    "status": "up",
+    "uptime": "98.20%",
+    "uptimeDay": "99.03%",
+    "uptimeWeek": "99.86%",
+    "uptimeMonth": "99.88%",
+    "uptimeYear": "98.20%",
+    "time": 579,
+    "timeDay": 1972,
+    "timeWeek": 1158,
+    "timeMonth": 626,
+    "timeYear": 579,
     "dailyMinutesDown": {
       "2026-11-09": 212,
       "2026-11-23": 598,
@@ -103,7 +103,7 @@
       "2026-12-17": 9,
       "2026-12-25": 14,
       "2026-12-31": 9,
-      "2027-01-01": 1
+      "2027-01-01": 5
     }
   },
   {
